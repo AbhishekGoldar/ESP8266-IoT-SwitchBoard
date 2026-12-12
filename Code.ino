@@ -23,16 +23,16 @@ const char* NTP_SERVER = "pool.ntp.org";
 
 // PIN DEFINATION
 
-#define RELAY1_PIN 5;
-#define RELAY2_PIN 4;
-#define RELAY3_PIN 14;
+#define RELAY1_PIN 5
+#define RELAY2_PIN 4
+#define RELAY3_PIN 14
 
-#define SWITCH1_PIN 12;
-#define SWITCH2_PIN 13;
-#define SWITCH3_PIN 16; // external pulldown required
+#define SWITCH1_PIN 12
+#define SWITCH2_PIN 13
+#define SWITCH3_PIN 16 // external pulldown required
 
-#define RELAY_ON LOW;
-#define RELAY_OFF HIGH;
+#define RELAY_ON LOW
+#define RELAY_OFF HIGH
 const uint8_t relayPins[3] = {RELAY1_PIN, RELAY2_PIN, RELAY3_PIN};
 const uint8_t switchPins[3] = {SWITCH1_PIN, SWITCH2_PIN, SWITCH3_PIN};
 
@@ -45,11 +45,14 @@ struct RelayCtl
     unsigned long lastDebounce = 0;
 
     bool timerActive = false;
-    unsigned long timerEndMills = 0;
+    unsigned long timerEndMillis = 0;
     bool timerThenState = false;
 
     bool schedEnabled = false;
-    int8_t sched0nH = -1, sched0nM  = -1, sched0ffH = -1, sched0ffM = -1;
+    int8_t sched0nH = -1;
+    int8_t sched0nM  = -1;
+    int8_t sched0ffH = -1;
+    int8_t sched0ffM = -1;
 };
 
 RelayCtl relays[3];
@@ -94,15 +97,15 @@ String statusJson() {
             remain = diff > 0 ? diff / 1000 : 0;
         }
         j += "{";
-            "\"state\":" + String(relay[i].state ? "true" : "false") + ",";
-            "\"timerActive\":" + String(relay[i].timerActive ? "true" : "false") + ",";
-            "\"timerRemainSec\":" + String(remain) + ",";
-            "\"timerThenOn\":" + String(relay[i].timerThenState ? "true" : "false") + ",";
-            "\"schedEnabled\":" + String(relay[i].schedEnabled ? "true" : "false") + ",";
-            "\"schedOnH\":" + String(relay[i].sched0nH) + ",";
-            "\"schedOnM\":" + String(relay[i].sched0nM) + ",";
-            "\"schedOffH\":" + String(relay[i].sched0ffH) + ",";
-            "\"schedOffM\":" + String(relay[i].sched0ffM);
+        j += "\"state\":" + String(relay[i].state ? "true" : "false") + ",";
+        j += "\"timerActive\":" + String(relay[i].timerActive ? "true" : "false") + ",";
+        j += "\"timerRemainSec\":" + String(remain) + ",";
+        j += "\"timerThenOn\":" + String(relay[i].timerThenState ? "true" : "false") + ",";
+        j += "\"schedEnabled\":" + String(relay[i].schedEnabled ? "true" : "false") + ",";
+        j += "\"schedOnH\":" + String(relay[i].sched0nH) + ",";
+        j += "\"schedOnM\":" + String(relay[i].sched0nM) + ",";
+        j += "\"schedOffH\":" + String(relay[i].sched0ffH) + ",";
+        j += "\"schedOffM\":" + String(relay[i].sched0ffM);
         j += "}";
         if (i < 2) j += ",";
     }
@@ -114,7 +117,7 @@ String statusJson() {
 // HTML PAGE
 String relayBlock(int i) {
     String n = String(i);
-    String h = "<div class='card'>":
+    String h = "<div class='card'>";
     h += "<h2>Appliance " + String(i + 1) + "</h2>";
     h += "<div class='row'><span>Status: <b id='st" + n + "'>-</b></span>";
     h += "<button onclick=\"toggle(" + n + ")\">Toggle</button></div>";
@@ -257,7 +260,7 @@ void handleNotFound() {
 void connectWifi() {
     WiFi.mode(WIFI_STA);
     WiFi.config(local_IP, gateway, subnet);
-    Wifi.begin(WIFI_SSID, WIFI_PASSWORD);
+    WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
     Serial.print("Connecting to WiFi");
       unsigned long start = millis();
   while (WiFi.status() != WL_CONNECTED && millis() - start < 20000) {
