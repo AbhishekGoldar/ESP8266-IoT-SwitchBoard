@@ -81,7 +81,10 @@ bool checkAuth() {
 bool getNow(struct tm &timeinfo)
 {
     if (!timeSynced) return false;
-    return getLocalTime(&timeinfo, 1000);
+    time_t now = time (nullptr);
+    if (now < 1000000) return false;
+    localtime_r(&now, &timeinfo);
+    return true;
 };
 
 String statusJson() {
@@ -93,11 +96,11 @@ String statusJson() {
     for (int i = 0; i < 3; i++) {
         long remain = 0;
         if  (relays[i].timerActive) {
-            long diff = (long)(relay[i].timerEndMills - millis());
+            long diff = (long)(relays[i].timerEndMills - millis());
             remain = diff > 0 ? diff / 1000 : 0;
         }
         j += "{";
-        j += "\"state\":" + String(relay[i].state ? "true" : "false") + ",";
+        j += "\"state\":" + String(relays[i].state ? "true" : "false") + ",";
         j += "\"timerActive\":" + String(relay[i].timerActive ? "true" : "false") + ",";
         j += "\"timerRemainSec\":" + String(remain) + ",";
         j += "\"timerThenOn\":" + String(relay[i].timerThenState ? "true" : "false") + ",";
@@ -276,7 +279,7 @@ void connectWifi() {
   }
 }
 
-void syncTime() {
+void time(nullptr)() {
   configTime(GMT_OFFSET_SEC, DST_OFFSET_SEC, NTP_SERVER);
   Serial.print("Syncing time");
   struct tm ti;
