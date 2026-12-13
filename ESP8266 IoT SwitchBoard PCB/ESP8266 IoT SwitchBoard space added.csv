@@ -1,0 +1,10 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Exclude from Simulation,Exclude from Position Files,Footprint,Datasheet
+"D1,D4,D6",3,MRA4003T3G,,,,,${EXCLUDE_FROM_POS_FILES},Diode_SMD:D_SMA,http://www.onsemi.com/pub_link/Collateral/MRA4003T3-D.PDF
+"D2,D3,D5",3,LED,,,,,${EXCLUDE_FROM_POS_FILES},LED_SMD:LED_0603_1608Metric,
+"J1,J3,J5",3,Screw_Terminal_01x02,,,,,${EXCLUDE_FROM_POS_FILES},TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm,
+"J2,J4,J6",3,Screw_Terminal_01x03,,,,,${EXCLUDE_FROM_POS_FILES},TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm,
+"K1,K2,K3",3,SANYOU_SRD_Form_C,,,,,${EXCLUDE_FROM_POS_FILES},Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C,http://www.sanyourelay.ca/public/products/pdf/SRD.pdf
+"Q1,Q2,Q3",3,MMBT2222A,,,,,${EXCLUDE_FROM_POS_FILES},Package_TO_SOT_SMD:SOT-23,https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf
+"R1,R4,R7",3,1K,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,
+"R2,R3,R5,R6,R8,R9",6,10K,,,,,${EXCLUDE_FROM_POS_FILES},Resistor_SMD:R_0603_1608Metric,
+U1,1,ESP-12E,,,,,${EXCLUDE_FROM_POS_FILES},ESP8266:ESP-12E_SMD,http://wiki.ai-thinker.com/_media/esp8266/esp8266_series_modules_user_manual_v1.1.pdf
