@@ -4,6 +4,24 @@ It is a WiFi based IoT project that controlls household appliances through WiFi 
 # Connection 
 Just Connect the outleta to the relays (like a switch) in series and connect the Toggle switch to the screw terminals.
 
+![Components](Images/Screenshot%20(8).png)
+
 # Uploading the Code 
 
-Download or Cody the code of the .ino file and go to Arduino IDE paste the code select the Board(NodeMCU or ESP-12E) and Port change the SSID and Password and also change the User and Pass or the Webpage (HTTP User and Pass). and upload the code to the ESP-12E module. Done.
+Download or Cody the code of the .ino file and go to Arduino IDE paste the code select the Board(NodeMCU or ESP-12E) and Port change the SSID and Password.
+
+![Components](Images/Screenshot%20(7)1.png)
+
+and also change the User and Pass or the Webpage (HTTP User and Pass). and upload the code to the ESP-12E module. Done.
+
+![Components](Images/Screenshot%20(7)2.png)
+
+# PCB IMAGES
+
+![Components](Images/Screenshot%20(1).png)
+![Components](Images/Screenshot%20(2).png)
+![Components](Images/Screenshot%20(3).png)
+
+
+#CODE SNIPPIT
+![Components](Images/Screenshot%20(8).png)
