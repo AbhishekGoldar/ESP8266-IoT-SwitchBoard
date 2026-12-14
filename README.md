@@ -27,4 +27,4 @@ and also change the User and Pass or the Webpage (HTTP User and Pass). and uploa
 ![Components](Images/Screenshot%20(8).png)
 
 #AI Usage 
-I have used AI for the some of the HTML code used in the Code ino file
+I used AI for the HTML page of the project in the Code.ino file and to prettify the code to make it more readable
