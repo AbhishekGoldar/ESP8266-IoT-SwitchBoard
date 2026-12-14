@@ -25,3 +25,6 @@ and also change the User and Pass or the Webpage (HTTP User and Pass). and uploa
 
 #CODE SNIPPIT
 ![Components](Images/Screenshot%20(8).png)
+
+#AI Usage 
+I have used AI for the some of the HTML code used in the Code ino file
