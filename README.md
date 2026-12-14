@@ -23,8 +23,8 @@ and also change the User and Pass or the Webpage (HTTP User and Pass). and uploa
 ![Components](Images/Screenshot%20(3).png)
 
 
-#CODE SNIPPIT
+# CODE SNIPPIT
 ![Components](Images/Screenshot%20(8).png)
 
-#AI Usage 
+# AI Usage 
 I used AI for the HTML page of the project in the Code.ino file and to prettify the code to make it more readable
