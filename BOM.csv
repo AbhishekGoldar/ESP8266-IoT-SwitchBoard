@@ -1,0 +1,19 @@
+,,,,,,,,,,,,,,,,,,,,,
+,,,,Download Time：2026-12-18 11:07:50,,,,"* Our matching results are updated in real-time, but stock and prices may change. 
+If it's been over 24 hours, please re-match before placing your order.",,,,,,,,,,,,,
+PCB Assembled Qty：2,,,,"Est. Total Price：8.3326
+(Pre-order parts require a quotation for final pricing.)",,,,,,,,,,,,,,,,,
+Your BOM,,,,Matched Parts,,,,,,,Order Information,,,,,,,,,,
+Designator,Comment,Footprint,JLCPCB Part #,Matches,Part #,Manufacturer,Footprint,Description,Category,Warning,JLCPCB Part #,Product link,Source,Lib Type,MOQ,Availability,My Parts(JLCPCB Parts),My Parts(Global sourcing & consigned parts),Rec. Order Qty,Unit Price ($),Total Price ($)
+U1,ESP-12E,ESP8266:ESP-12E_SMD,,Select by System,ESP-12E,Ai-Thinker,ESP8266:ESP-12E_SMD,"-20℃~+70℃ -90dBm 16dBm 170mA 2.4GHz 3V~3.6V 56mA 802.11b/g/n ESP8266 Chip On-board PCB Antenna Over-the-air (OTA) update UART、SPI、I2C SMD,24x16mm WiFi Modules ROHS",WiFi Modules,,C89297,https://jlcpcb.com/partdetail/AiThinker-ESP12E/C89297,In-stock,Extended,1,914,0,0,2,3.5007,7.0014
+"R1,R4,R7",1K,Resistor_SMD:R_0603_1608Metric,,Unconfirmed,0603WAF1001T5E,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0603_1608Metric,-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Chip Resistor - Surface Mount,1.The comment (0603WAF1001T5E) of this part does not match the one (1K) provided in your BOM. Please confirm;,C21190,https://jlcpcb.com/partdetail/21904-0603WAF1001T5E/C21190,In-stock,Basic,1,30980732,0,0,20,0.0015,0.03
+"R2,R3,R5,R6,R8,R9",10K,Resistor_SMD:R_0603_1608Metric,,Unconfirmed,0603WAF1002T5E,UNI-ROYAL(Uniroyal Elec),Resistor_SMD:R_0603_1608Metric,-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS,Chip Resistor - Surface Mount,1.The comment (0603WAF1002T5E) of this part does not match the one (10K) provided in your BOM. Please confirm;,C25804,https://jlcpcb.com/partdetail/26547-0603WAF1002T5E/C25804,In-stock,Basic,1,41178062,0,0,22,0.0017,0.0374
+"D1,D4,D6",MRA4003T3G,Diode_SMD:D_SMA,,Select by System,MRA4003T3G,onsemi,Diode_SMD:D_SMA,-55℃~+150℃ 1 Independent 1.18V@2A 10uA@300V 1A 300V 30A SMA(DO-214AC) Diodes - General Purpose ROHS,Diodes - General Purpose,,C94410,https://jlcpcb.com/partdetail/onsemi-MRA4003T3G/C94410,In-stock,Extended,1,12052,0,0,8,0.0944,0.7552
+"D2,D3,D5",LED,LED_SMD:LED_0603_1608Metric,,Unconfirmed,KT-0603W,Hubei KENTO Elec,LED_SMD:LED_0603_1608Metric,-40℃~+85℃ 100mW 120° 2.6V~3.1V 360mcd 5mA Discrete Diode Top-mount White Yellow Lens 0603 LED Indication - Discrete ROHS,LED Indication - Discrete,1.The comment (KT-0603W) of this part does not match the one (LED) provided in your BOM. Please confirm;,C2290,https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0603W/C2290,In-stock,Basic,1,2793985,0,0,20,0.0122,0.244
+"Q1,Q2,Q3",MMBT2222A,Package_TO_SOT_SMD:SOT-23,,Select by System,MMBT2222A,hongjiacheng,Package_TO_SOT_SMD:SOT-23,-55℃~+150℃ 1 NPN 100 100nA 1V 300MHz 300mW 40V 600mA 6V NPN Standalone SOT-23 Bipolar (BJT) ROHS,Bipolar (BJT),,C7420351,https://jlcpcb.com/partdetail/hongjiacheng-MMBT2222A/C7420351,In-stock,Extended,1,522454,0,0,14,0.0189,0.2646
+"J1,J3,J5",Screw_Terminal_01x02,TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm,,No,XY126V,XINYA,,,,,,https://robu.in/product/xy126v-5-0-xinya-2-pin-screw-terminal-blockgreen,,,1,,,,,0.0867,0.1734
+"J2,J4,J6",Screw_Terminal_01x03,TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm,,,,,,,,,,https://www.flyrobo.in/3-pin-5.08mm-pitch-plug-screw-terminal-block-connector,,,1,,,,,0.0867,0.1734
+"K1,K2,K3",SANYOU_SRD_Form_C,Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C,,,,,,,,,,https://quartzcomponents.com/products/spdt-5v-pcb-relay,,,1,,,,,0.1951,0.5853
+TOTAL,,,,,,,,,,,,,,,,,,,,3.9979,9.2647
+PCB And Delivery Charges,,,,,,,,,,,,,,,,,,,,~35 Due to Remote location,40
+Grand Total ,,,,,,,,,,,,,,,,,,,,38.9979,49.2647
